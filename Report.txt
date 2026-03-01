@@ -1,0 +1,61 @@
+Stack ADT
+
+An ADT defines the behavior of a data structure without specifying its implementation.
+Stack operations (push, pop, peek) take O(1) time because they work at the top element only.
+
+Factorial
+
+Time Complexity: O(n)
+Space Complexity: O(n) (recursion stack)
+Best, Average, Worst: Θ(n)
+
+Fibonacci
+
+Naive Fibonacci:
+
+Time: O(2ⁿ)
+
+Space: O(n)
+
+Memoized Fibonacci:
+
+Time: O(n)
+
+Space: O(n)
+
+Naive Fibonacci is slow because it recalculates the same values many times.
+
+Tower of Hanoi
+
+Number of moves = 2ⁿ − 1
+Time Complexity: O(2ⁿ)
+Space Complexity: O(n)
+Each step solves a smaller problem of size n−1.
+
+Binary Search
+
+Divide the array into halves each time.
+
+Recurrence:
+T(n) = T(n/2) + O(1) → O(log n)
+
+Best case: O(1)
+Average/Worst: O(log n)
+
+Paradigm Reflection
+
+Binary Search → Divide & Conquer
+Problem is divided into smaller halves.
+
+Fibonacci Memoization → Dynamic Programming
+Stores previous results to avoid recomputation.
+
+Tower of Hanoi → Recursion
+Base case: n = 1
+Each call solves a smaller version of the problem.
+
+Real-Life Examples
+
+Divide & Conquer: Searching a name in a dictionary
+Dynamic Programming: Saving previous calculations in a calculator
+Greedy: Giving change using largest currency notes first
